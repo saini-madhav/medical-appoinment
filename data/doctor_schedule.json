@@ -1,0 +1,99 @@
+{
+  "doctor_info": {
+    "name": "Dr. Sarah Johnson",
+    "specialization": "General Practice",
+    "license": "MD-12345",
+    "experience_years": 15
+  },
+  "working_hours": {
+    "monday": {
+      "start": "09:00",
+      "end": "18:00",
+      "break": {
+        "start": "12:00",
+        "end": "13:00"
+      }
+    },
+    "tuesday": {
+      "start": "09:00",
+      "end": "18:00",
+      "break": {
+        "start": "12:00",
+        "end": "13:00"
+      }
+    },
+    "wednesday": {
+      "start": "09:00",
+      "end": "18:00",
+      "break": {
+        "start": "12:00",
+        "end": "13:00"
+      }
+    },
+    "thursday": {
+      "start": "09:00",
+      "end": "18:00",
+      "break": {
+        "start": "12:00",
+        "end": "13:00"
+      }
+    },
+    "friday": {
+      "start": "09:00",
+      "end": "17:00",
+      "break": {
+        "start": "12:00",
+        "end": "13:00"
+      }
+    },
+    "saturday": {
+      "start": "10:00",
+      "end": "14:00",
+      "break": null
+    },
+    "sunday": null
+  },
+  "existing_appointments": [
+    {
+      "date": "2024-01-16",
+      "start_time": "10:00",
+      "end_time": "10:30",
+      "type": "general_consultation",
+      "patient_name": "John Smith",
+      "status": "confirmed"
+    },
+    {
+      "date": "2024-01-16",
+      "start_time": "14:00",
+      "end_time": "14:30",
+      "type": "general_consultation",
+      "patient_name": "Mary Williams",
+      "status": "confirmed"
+    },
+    {
+      "date": "2024-01-17",
+      "start_time": "11:00",
+      "end_time": "11:15",
+      "type": "followup",
+      "patient_name": "Robert Brown",
+      "status": "confirmed"
+    },
+    {
+      "date": "2024-01-18",
+      "start_time": "15:30",
+      "end_time": "16:00",
+      "type": "general_consultation",
+      "patient_name": "Lisa Davis",
+      "status": "confirmed"
+    }
+  ],
+  "appointment_durations": {
+    "general_consultation": 30,
+    "followup": 15,
+    "physical": 45,
+    "specialist": 60
+  },
+  "buffer_time_minutes": 0,
+  "advance_booking_days": 90,
+  "same_day_booking_cutoff": "16:00"
+}

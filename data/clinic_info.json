@@ -1,0 +1,84 @@
+{
+  "clinic_details": {
+    "name": "HealthCare Medical Clinic",
+    "location": "123 Medical Plaza, Suite 456, Healthcare City, HC 12345",
+    "directions": "Located in the Medical Plaza building. Parking available on floors 2-4. Main entrance on Healthcare Boulevard.",
+    "parking": "Free parking available in the Medical Plaza parking garage (floors 2-4). Validation available at reception.",
+    "hours_of_operation": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "10:00 AM - 2:00 PM",
+      "sunday": "Closed"
+    }
+  },
+  "insurance_billing": {
+    "accepted_insurance": [
+      "Blue Cross Blue Shield",
+      "Aetna",
+      "Cigna",
+      "UnitedHealthcare",
+      "Medicare",
+      "Medicaid"
+    ],
+    "payment_methods": [
+      "Cash",
+      "Credit Card",
+      "Debit Card",
+      "Health Savings Account (HSA)",
+      "Flexible Spending Account (FSA)"
+    ],
+    "billing_policies": "Co-pays are due at time of service. We accept most major insurance plans. For uninsured patients, we offer self-pay discounts."
+  },
+  "visit_preparation": {
+    "required_documents": [
+      "Government-issued photo ID",
+      "Insurance card (if applicable)",
+      "List of current medications",
+      "Previous medical records (if new patient)"
+    ],
+    "first_visit_procedures": "New patients should arrive 15 minutes early to complete registration forms. Please bring your insurance information and a list of current medications.",
+    "what_to_bring": [
+      "Insurance card",
+      "Photo ID",
+      "List of medications",
+      "Medical history summary",
+      "Referral letter (if applicable)"
+    ]
+  },
+  "policies": {
+    "cancellation_policy": "Please provide at least 24 hours notice for cancellations. Late cancellations or no-shows may incur a $50 fee.",
+    "late_arrival_policy": "Patients arriving more than 15 minutes late may need to reschedule. Please call ahead if you're running late.",
+    "covid19_protocols": "Masks are optional but recommended. Temperature checks at entrance. Please reschedule if you have COVID-19 symptoms."
+  },
+  "appointment_types": {
+    "general_consultation": {
+      "duration": 30,
+      "description": "General health assessment and consultation with physician",
+      "price_range": "$150-$200 (without insurance)"
+    },
+    "followup": {
+      "duration": 15,
+      "description": "Follow-up visit for ongoing treatment or condition monitoring",
+      "price_range": "$75-$100 (without insurance)"
+    },
+    "physical": {
+      "duration": 45,
+      "description": "Comprehensive physical examination including vitals and lab work",
+      "price_range": "$200-$300 (without insurance)"
+    },
+    "specialist": {
+      "duration": 60,
+      "description": "Consultation with specialist physician for specific conditions",
+      "price_range": "$250-$400 (without insurance)"
+    }
+  },
+  "contact": {
+    "phone": "(555) 123-4567",
+    "email": "appointments@healthcareclinic.com",
+    "website": "www.healthcareclinic.com",
+    "emergency_line": "(555) 123-9999"
+  }
+}
